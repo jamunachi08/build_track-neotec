@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Usama Abdullah and contributors
+# Copyright (c) 2026, Neotec. See license.txt and THIRD_PARTY_NOTICES.txt
 # For license information, please see license.txt
 
 """Labour on site from the daily reports: headcount, man-hours, overtime and cost by trade, day, project or workforce."""

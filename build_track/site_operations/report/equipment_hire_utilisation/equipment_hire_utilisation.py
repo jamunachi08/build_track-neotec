@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Usama Abdullah and contributors
+# Copyright (c) 2026, Neotec. See license.txt and THIRD_PARTY_NOTICES.txt
 # For license information, please see license.txt
 
 """How hard each machine on hire is working: worked, idle and breakdown hours, utilisation and cost per hour."""

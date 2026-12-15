@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Usama Abdullah and contributors
+# Copyright (c) 2026, Neotec. See license.txt and THIRD_PARTY_NOTICES.txt
 # For license information, please see license.txt
 
 """What each subcontract commits us to, what has been certified, held back, invoiced and is still unpaid."""

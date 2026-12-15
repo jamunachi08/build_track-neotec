@@ -13,7 +13,6 @@ Bills of Quantities with Cost Build-ups · Variation Orders · Site Diaries with
 ![Frappe](https://img.shields.io/badge/Frappe-v14%20%7C%20v15%20%7C%20v16-0089FF?logo=frappe&logoColor=white)
 ![ERPNext](https://img.shields.io/badge/ERPNext-v14%20%7C%20v15%20%7C%20v16-2F9E44)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </div>
 
@@ -377,4 +376,5 @@ _Add screenshots of the Construction Cockpit, a BOQ with its cost build-up, an I
 
 ## License
 
-MIT. See [license.txt](license.txt).
+See license.txt and THIRD_PARTY_NOTICES.txt.
+

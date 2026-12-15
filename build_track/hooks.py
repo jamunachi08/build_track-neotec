@@ -3,7 +3,7 @@ app_title = "BuildTrack by Neotec"
 app_publisher = "Neotec"
 app_description = "Construction project costing and progress billing on ERPNext: bills of quantities with cost build-ups, variation orders, site daily reports with photos, equipment hire, interim payment certificates with retention and advance recovery, subcontractor certificates, earned value and S-curves"
 app_email = "support@netec.ai"
-app_license = "MIT"
+app_license = "Proprietary"
 required_apps = ["frappe", "erpnext"]
 
 add_to_apps_screen = [

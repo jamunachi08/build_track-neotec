@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Usama Abdullah and contributors
+# Copyright (c) 2026, Neotec. See license.txt and THIRD_PARTY_NOTICES.txt
 # For license information, please see license.txt
 
 import frappe
@@ -43,6 +43,27 @@ class EquipmentHire(Document):
 			frappe.throw(_("{0} is closed.").format(self.construction_project))
 		if self.docstatus == 0:
 			self.status = "Draft"
+
+	def before_submit(self):
+		self.check_double_booking()
+
+	def check_double_booking(self):
+		"""One machine (by registration number) cannot be on two hires for the same dates."""
+		if not self.registration_no:
+			return
+		start = getdate(self.hire_start)
+		end = getdate(self.off_hire_date or self.expected_off_hire or "9999-12-31")
+		clash = frappe.db.sql(
+			"""select name from `tabEquipment Hire`
+			where docstatus = 1 and name != %s and registration_no = %s and hire_start <= %s
+			and coalesce(off_hire_date, expected_off_hire, '9999-12-31') >= %s
+			limit 1 for update""",
+			(self.name, self.registration_no, end, start),
+		)
+		if clash:
+			frappe.throw(
+				_("{0} is already on hire for these dates: {1}").format(self.registration_no, clash[0][0])
+			)
 
 	def on_submit(self):
 		self.db_set("status", "On Hire")
